@@ -1,0 +1,60 @@
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  height: var(--navbar-height);
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray-200);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.navbar-inner {
+  max-width: 1200px; margin: 0 auto;
+  height: 100%; display: flex; align-items: center; gap: 24px;
+  padding: 0 24px;
+}
+.navbar-brand {
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none; font-weight: 800; font-size: 18px;
+  color: var(--gray-900); white-space: nowrap;
+}
+.brand-icon { font-size: 22px; }
+.brand-text { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+.navbar-links { display: flex; align-items: center; gap: 4px; flex: 1; }
+.nav-link {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: var(--radius-sm);
+  text-decoration: none; font-size: 14px; font-weight: 500;
+  color: var(--gray-600); transition: all 0.15s;
+}
+.nav-link:hover { background: var(--gray-100); color: var(--gray-900); }
+.nav-link.active { background: var(--primary-light); color: var(--primary); font-weight: 600; }
+.nav-icon { font-size: 16px; }
+
+.navbar-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.user-info { display: flex; align-items: center; gap: 10px; }
+.user-avatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 700; font-size: 14px;
+}
+.user-details { display: flex; flex-direction: column; }
+.user-name { font-size: 13px; font-weight: 600; color: var(--gray-800); line-height: 1.2; }
+.user-role { font-size: 11px; color: var(--gray-500); }
+
+.hamburger { display: none; background: none; border: none; cursor: pointer; font-size: 20px; padding: 6px; border-radius: 6px; }
+.hamburger:hover { background: var(--gray-100); }
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none; position: fixed; top: var(--navbar-height); left: 0; right: 0;
+    background: var(--white); flex-direction: column; padding: 12px;
+    border-bottom: 1px solid var(--gray-200); box-shadow: var(--shadow-md);
+    gap: 4px; z-index: 99;
+  }
+  .navbar-links.open { display: flex; }
+  .nav-link { padding: 12px 16px; }
+  .hamburger { display: block; }
+  .user-details { display: none; }
+  .brand-text { display: none; }
+}

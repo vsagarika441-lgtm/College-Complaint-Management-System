@@ -1,0 +1,32 @@
+.auth-page {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 50%, #4c1d95 100%);
+  padding: 24px;
+}
+.auth-brand { text-align: center; color: white; margin-bottom: 32px; }
+.auth-logo { font-size: 52px; margin-bottom: 8px; }
+.auth-brand h1 { font-size: 28px; font-weight: 800; margin-bottom: 4px; }
+.auth-brand p { color: rgba(255,255,255,0.7); font-size: 14px; }
+
+.auth-card {
+  background: var(--white); border-radius: var(--radius-xl);
+  padding: 36px; width: 100%; max-width: 420px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+.auth-title { font-size: 22px; font-weight: 800; color: var(--gray-900); margin-bottom: 4px; }
+.auth-subtitle { color: var(--gray-500); font-size: 14px; margin-bottom: 20px; }
+
+.demo-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 20px; }
+.demo-btn {
+  padding: 8px 12px; border-radius: var(--radius-sm);
+  border: 1.5px solid var(--gray-200); background: var(--gray-50);
+  cursor: pointer; font-size: 13px; font-weight: 500;
+  color: var(--gray-600); font-family: inherit; transition: all 0.15s;
+}
+.demo-btn:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
+.demo-btn-admin:hover { border-color: var(--secondary); color: var(--secondary); background: #faf5ff; }
+
+.auth-footer { text-align: center; margin-top: 20px; font-size: 14px; color: var(--gray-500); }
+.auth-footer a { color: var(--primary); font-weight: 600; text-decoration: none; }
+.auth-footer a:hover { text-decoration: underline; }
